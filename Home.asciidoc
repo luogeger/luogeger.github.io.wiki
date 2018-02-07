@@ -1,1 +1,7 @@
-Welcome to the luogeger.github.io wiki!
+**Welcome** to the luogeger.github.io wiki!
+
+```javascript
+function getMoney () {
+    console.log('money')
+}
+```
