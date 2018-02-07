@@ -4,4 +4,8 @@
 function getMoney () {
     console.log('money')
 }
+
+function getGirl () {
+    console.log('girl')
+}
 ```
